@@ -1,0 +1,6 @@
+data/*.csv
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+results/model.joblib

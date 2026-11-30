@@ -1,0 +1,82 @@
+{
+  "rows": 962,
+  "unique_resumes": 166,
+  "categories": 25,
+  "fair": [
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.868961038961039,
+      "accuracy_sd": 0.0487428105909286,
+      "macro_f1": 0.834066762866763,
+      "seconds": 1.0
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8497186147186147,
+      "accuracy_sd": 0.05183400178752549,
+      "macro_f1": 0.8107059163059164,
+      "seconds": 2.8
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.8180735930735931,
+      "accuracy_sd": 0.04785728480754916,
+      "macro_f1": 0.7781125541125541,
+      "seconds": 53.0
+    },
+    {
+      "model": "KNN (cosine)",
+      "accuracy": 0.792987012987013,
+      "accuracy_sd": 0.04586055529985773,
+      "macro_f1": 0.7381460317460318,
+      "seconds": 0.5
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7784415584415585,
+      "accuracy_sd": 0.050717542063061595,
+      "macro_f1": 0.7307682983682985,
+      "seconds": 13.3
+    },
+    {
+      "model": "Naive Bayes",
+      "accuracy": 0.785887445887446,
+      "accuracy_sd": 0.05474361893770159,
+      "macro_f1": 0.7286938394938395,
+      "seconds": 0.7
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.7530303030303032,
+      "accuracy_sd": 0.040073698527756614,
+      "macro_f1": 0.7054231842231841,
+      "seconds": 209.9
+    }
+  ],
+  "best_model": "Linear SVM",
+  "leaky": [
+    {
+      "model": "Logistic Regression",
+      "leaky_accuracy": 0.9948186528497409,
+      "test_resumes_also_in_training": 192,
+      "test_size": 193
+    },
+    {
+      "model": "Linear SVM",
+      "leaky_accuracy": 0.9948186528497409,
+      "test_resumes_also_in_training": 192,
+      "test_size": 193
+    },
+    {
+      "model": "KNN (cosine)",
+      "leaky_accuracy": 0.9948186528497409,
+      "test_resumes_also_in_training": 192,
+      "test_size": 193
+    }
+  ],
+  "counterfactual": {
+    "comparisons": 664,
+    "prediction_changed": 0,
+    "skill_scores_changed": 0
+  }
+}
